@@ -8,11 +8,17 @@
 ### Single Color Approaches
 **Shift Register Driven** 
 - You can have shift registers directly drive the LEDs
-- The MCU supplies addresses at the right times
+- The image is stored in the MCU's memory
+- The MCU supplies addresses at the right times to the shift register
+- Shift register sends digital high or low to turn off/on LEDs
 
 **Read straight from memory**
-- Have a memory IC which contains data about the image
-- Have some digital circuit in the middle/FPGA which converts that image a 
+- Have a memory IC which contains value of the LED at a certain position
+- Depending of the position of the LED strip, there will be some digital circuit which will read through the RAM at points in time
+- This requires an FPGA or digital circuit in the center
+
+### Multi-Color Approaches
+Same concept as single-color except the amount of hardware is tripled. This means that you will need more board space to do this.
 
 | Type        | Pros           | Cons  |
 | ------------- |:-------------:| :-----:|
