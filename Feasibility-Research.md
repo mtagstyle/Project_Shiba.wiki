@@ -18,7 +18,10 @@
 - This requires an FPGA or digital circuit in the center
 
 ### Multi-Color Approaches
-Same concept as single-color except the amount of hardware is tripled. This means that you will need more board space to do this.
+**Use a dedicated PWM driver**
+- These ICs accept an I2C/SPI input and output a PWM signal out GPIOs which can be used to drive LEDs
+- I've already printed a board doing this
+
 
 | Type        | Pros           | Cons  |
 | ------------- |:-------------:| :-----:|
