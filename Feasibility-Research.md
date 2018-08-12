@@ -21,7 +21,7 @@
 **Use a dedicated PWM driver**
 - These ICs accept an I2C/SPI input and output a PWM signal out GPIOs which can be used to drive LEDs
 - I've already printed a board doing this
-
+![PWM Driver Circuit](https://github.com/mtagstyle/Project_Shiba/blob/master/media/LED_Pwm.PNG)
 
 | Type        | Pros           | Cons  |
 | ------------- |:-------------:| :-----:|
