@@ -89,6 +89,6 @@ https://www.youtube.com/watch?v=EA_QExRYVTU
 | Metric        | 2D            |         3D |
 | ------------- |:-------------:| :-----:    |
 | Feasibility   |3 (Easier Mechanical)   |     3 (Easier Software) |
-| Cost          |      4        |     2      |
+| Cost          |      4        |     3      |
 | Coolness      |      4        |     5      |
-| **Total**     |      **11**   |    **10**   |
+| **Total**     |      **11**   |    **11**   |
