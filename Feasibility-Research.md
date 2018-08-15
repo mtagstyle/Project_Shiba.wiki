@@ -1,6 +1,6 @@
 # Metrics:
-- Feasibilty (1=Ezpz, 5=Moderate, 10=Literally Impossible)
-- Cost
+- Feasibilty (5=Ezpz, 3=Moderate, 1=Literally Impossible)
+- Cost (1=Expensive, 5=Cheapest)
 - Coolness
 
 ## Color vs Single Color
@@ -28,7 +28,9 @@
 - I've already printed a board doing this
 ![PWM Driver Circuit](https://github.com/mtagstyle/Project_Shiba/blob/master/media/LED_Pwm.PNG)
 
-| Type        | Pros           | Cons  |
-| ------------- |:-------------:| :-----:|
-| Single Color | right-aligned |  |
-| Multi Color | centered      |    |
+| Metric        | Single-Color | Multi-Color |
+| ------------- |:-------------:| :-----:    |
+| Feasibility   |      4        |     3      |
+| Cost          |      4        |     2      |
+| Coolness      |      2        |     4      |
+| Total         |      10       |     9      |
