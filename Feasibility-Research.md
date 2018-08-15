@@ -54,8 +54,8 @@ https://www.youtube.com/watch?v=p_9SHP0tumA
 |![](https://github.com/mtagstyle/Project_Shiba/blob/master/media/2dStill.png) | ![](https://github.com/mtagstyle/Project_Shiba/blob/master/media/2dSpinninng.png)|
 
 * Easy to show text/ascii
-* Easy to balance
 * Hard to show an image
+* Easy to balance
 * Small form factor/lightweight
 
 ### 3D Approaches
