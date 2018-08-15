@@ -33,4 +33,4 @@
 | Feasibility   |      4        |     3      |
 | Cost          |      4        |     2      |
 | Coolness      |      2        |     4      |
-| Total         |      10       |     9      |
+| **Total**     |      **10**   |    **9**   |
