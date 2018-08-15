@@ -60,6 +60,7 @@ https://www.youtube.com/watch?v=p_9SHP0tumA
 
 ### 3D Approaches
 **Spinning PCB (Cylinder)**
+
 Same concept as the 2D approach, but the LED strip is mounted upwards so that when it spins, it forms a cylinder instead of a circle. 
 https://www.youtube.com/watch?v=EA_QExRYVTU
 
@@ -73,6 +74,7 @@ https://www.youtube.com/watch?v=EA_QExRYVTU
 * Probably heavier/larger
 
 **Spinning PCB (Globe)**
+
 Same concept as the cylinder, but the LED strip is curved to form an ARC instead of being straight
 https://www.youtube.com/watch?v=EA_QExRYVTU
 
