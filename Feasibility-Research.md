@@ -43,6 +43,7 @@
 
 ### 2D Approaches
 **Spinning PCB**
+
 A PCB containing a strip of LEDs is attached to a motor where a circular image is formed via persistence of vision. A sensor is attached to monitor the revolutions per minute. Given the revolutions per minute, we can get how long to show an LED for at an interval of time
 
 |Example (Still)           |  Example (In Motion) |
