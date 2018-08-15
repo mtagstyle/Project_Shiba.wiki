@@ -3,7 +3,7 @@
 - Cost (1=Expensive, 5=Cheapest)
 - Coolness
 
-## Color vs Single Color
+## Single Color vs Multi Color
 
 ### Single Color Approaches
 **Drive straight from MCU**
@@ -36,3 +36,7 @@
 | Cost          |      4        |     2      |
 | Coolness      |      2        |     4      |
 | **Total**     |      **10**   |    **9**   |
+
+## 3D vs 2D
+
+### 2D Approaches
