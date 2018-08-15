@@ -6,6 +6,11 @@
 ## Color vs Single Color
 
 ### Single Color Approaches
+**Drive straight from MCU**
+- Duh
+- Drive from a transistor
+- You probably dont have enough GPIOs
+
 **Shift Register Driven** 
 - You can have shift registers directly drive the LEDs
 - The image is stored in the MCU's memory
