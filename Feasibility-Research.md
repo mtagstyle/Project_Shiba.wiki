@@ -52,6 +52,15 @@ Then, over that 1 cycle, and with a predetermined image resolution, we will know
 |:-------------------------:|:-------------------------:|
 |![](https://github.com/mtagstyle/Project_Shiba/blob/master/media/2dStill.png) | ![](https://github.com/mtagstyle/Project_Shiba/blob/master/media/2dSpinninng.png)|
 
-+ Easy to show text/ascii
-+ Easy to balance
-- Hard to show an image
+* Easy to show text/ascii
+* Easy to balance
+* Hard to show an image
+* Small form factor/lightweight
+
+### 3D Approaches
+**Spinning PCB (Cylinder)**
+Same concept as the 2D approach, but the LED strip is mounted upwards so that when it spins, it forms a cylinder instead of a circle. https://www.youtube.com/watch?v=EA_QExRYVTU
+
+|Example (Still)           |  Example (In Motion) |
+|:-------------------------:|:-------------------------:|
+|![]() | ![]()|
