@@ -63,4 +63,4 @@ Same concept as the 2D approach, but the LED strip is mounted upwards so that wh
 
 |Example (Still)           |  Example (In Motion) |
 |:-------------------------:|:-------------------------:|
-|![]() | ![]()|
+|![](https://github.com/mtagstyle/Project_Shiba/blob/master/media/cylinder_still.PNG) | ![](https://github.com/mtagstyle/Project_Shiba/blob/master/media/Cylinder_Moving.PNG)|
