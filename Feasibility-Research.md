@@ -85,3 +85,10 @@ https://www.youtube.com/watch?v=EA_QExRYVTU
 * All specs same as cylinder
 * Potentially easier to balance than the cylinder (Center of mass is more towards the center)
 * Except much harder to work around a curved LED strip (Implying curved PCB)
+
+| Metric        | 2D            |         3D |
+| ------------- |:-------------:| :-----:    |
+| Feasibility   |      ?        |     ?      |
+| Cost          |      4        |     2      |
+| Coolness      |      4        |     5      |
+| **Total**     |      **8+?**   |    **7+?**   |
