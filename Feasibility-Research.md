@@ -91,4 +91,4 @@ https://www.youtube.com/watch?v=EA_QExRYVTU
 | Feasibility   |3 (Easier Mechanical)   |     3 (Easier Software) |
 | Cost          |      4        |     2      |
 | Coolness      |      4        |     5      |
-| **Total**     |      **8+?**   |    **7+?**   |
+| **Total**     |      **11**   |    **10**   |
