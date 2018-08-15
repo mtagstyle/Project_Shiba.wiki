@@ -43,9 +43,10 @@
 
 ### 2D Approaches
 **Spinning PCB**
-Solarized dark             |  Solarized Ocean
-:-------------------------:|:-------------------------:
-![Example (Still)](https://github.com/mtagstyle/Project_Shiba/blob/master/media/2dStill.png) | ![Example (In Motion)](https://github.com/mtagstyle/Project_Shiba/blob/master/media/2dSpinninng.png)
+
+|Example (Still)           |  Example (In Motion) |
+|:-------------------------:|:-------------------------:|
+|![](https://github.com/mtagstyle/Project_Shiba/blob/master/media/2dStill.png) | ![](https://github.com/mtagstyle/Project_Shiba/blob/master/media/2dSpinninng.png)|
 
 + Easy to show text/ascii
 - Hard to show an image
