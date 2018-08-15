@@ -71,3 +71,14 @@ https://www.youtube.com/watch?v=EA_QExRYVTU
 * Easy to show an image
 * Probably hard to balance
 * Probably heavier/larger
+
+**Spinning PCB (Globe)**
+Same concept as the cylinder, but the LED strip is curved to form an ARC instead of being straight
+https://www.youtube.com/watch?v=EA_QExRYVTU
+
+|Example (Still)           |  Example (In Motion) |
+|:-------------------------:|:-------------------------:|
+|![]() | ![]()|
+
+* All specs same as cylinder
+* Except much harder to work around a curved LED strip (Implying curved PCB)
