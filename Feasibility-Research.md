@@ -47,6 +47,7 @@
 A PCB containing a strip of LEDs is attached to a motor where a circular image is formed via persistence of vision. A sensor is attached to monitor the revolutions per minute. Given the revolutions per minute, we can get the period (How long it takes for a full cycle).
 
 Then, over that 1 cycle, and with a predetermined image resolution, we will know how long to flash the LEDs for in order to show 1 segment of the image.
+https://www.youtube.com/watch?v=p_9SHP0tumA
 
 |Example (Still)           |  Example (In Motion) |
 |:-------------------------:|:-------------------------:|
@@ -59,8 +60,14 @@ Then, over that 1 cycle, and with a predetermined image resolution, we will know
 
 ### 3D Approaches
 **Spinning PCB (Cylinder)**
-Same concept as the 2D approach, but the LED strip is mounted upwards so that when it spins, it forms a cylinder instead of a circle. https://www.youtube.com/watch?v=EA_QExRYVTU
+Same concept as the 2D approach, but the LED strip is mounted upwards so that when it spins, it forms a cylinder instead of a circle. 
+https://www.youtube.com/watch?v=EA_QExRYVTU
 
 |Example (Still)           |  Example (In Motion) |
 |:-------------------------:|:-------------------------:|
 |![](https://github.com/mtagstyle/Project_Shiba/blob/master/media/cylinder_still.PNG) | ![](https://github.com/mtagstyle/Project_Shiba/blob/master/media/Cylinder_Moving.PNG)|
+
+* Just as easy to show text/ascii
+* Easy to show an image
+* Probably hard to balance
+* Probably heavier/larger
