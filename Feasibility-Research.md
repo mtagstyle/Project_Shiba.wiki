@@ -47,6 +47,7 @@
 A PCB containing a strip of LEDs is attached to a motor where a circular image is formed via persistence of vision. A sensor is attached to monitor the revolutions per minute. Given the revolutions per minute, we can get the period (How long it takes for a full cycle).
 
 Then, over that 1 cycle, and with a predetermined image resolution, we will know how long to flash the LEDs for in order to show 1 segment of the image.
+
 https://www.youtube.com/watch?v=p_9SHP0tumA
 
 |Example (Still)           |  Example (In Motion) |
@@ -75,7 +76,8 @@ https://www.youtube.com/watch?v=EA_QExRYVTU
 
 **Spinning PCB (Globe)**
 
-Same concept as the cylinder, but the LED strip is curved to form an ARC instead of being straight
+Same concept as the cylinder, but the LED strip is curved to form an ARC instead of being straight.
+
 https://www.youtube.com/watch?v=EA_QExRYVTU
 
 |Example (Still)           |  Example (In Motion) |
