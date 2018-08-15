@@ -28,6 +28,7 @@
 - I've already printed a board doing this
 ![PWM Driver Circuit](https://github.com/mtagstyle/Project_Shiba/blob/master/media/LED_Pwm.PNG)
 
+Single Color vs Multicolor Tally
 | Metric        | Single-Color | Multi-Color |
 | ------------- |:-------------:| :-----:    |
 | Feasibility   |      4        |     3      |
