@@ -9,7 +9,7 @@ Functional:
 - System should not blind you
 
 Non-functional:
-- System SHOULD support a resolution of either 64x128 or 128x256
+- System SHOULD support a resolution of either 64x128
 - System SHOULD be scalable (Not much rework required to add new or more functionality)
 - System SHOULD be the height of 8 inches (Height of a 500 ml water bottle)
 - System SHOULD keep the user interface flexible to allow other things to change (i.e.: Cabled connection, ANT, etc.)
