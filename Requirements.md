@@ -17,8 +17,6 @@ Non-functional:
 - System MUST have modular mechanical parts
 
 Discussion Items:
-- System does not require multiple power sources
-- System SHOULD be able to support images being sent at a rate of 15 images/second (no)
 - Cost effective (0-200, 200-500, 500-1000, 1000+)
 
 Research Feasibility:
