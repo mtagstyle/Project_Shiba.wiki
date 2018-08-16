@@ -14,7 +14,7 @@ Non-functional:
 - System SHOULD be the height of 8 inches (Height of a 500 ml water bottle)
 - System SHOULD keep the user interface flexible to allow other things to change (i.e.: Cabled connection, ANT, etc.)
 - System MUST be PCB'ed
-- System should have modular mechanical parts
+- System MUST have modular mechanical parts
 
 Discussion Items:
 - System does not require multiple power sources
