@@ -23,7 +23,6 @@ Discussion Items:
 - Cost effective (0-200, 200-500, 500-1000, 1000+)
 
 Research Feasibility:
-- 2D plane vs 3D plane
-- System must be able to display colored images
+- 2D plane vs 3D plane (Chose GLOBE)
+- System must be able to display colored images (Chosen to be RGB)
   - System MUST support an 8-bit color depth
-- Rotation speed controllable or limited
