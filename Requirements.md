@@ -7,6 +7,7 @@ Functional:
 - System must be safe to touch without harming the user
 - System can be manually powered on or off without shutting off power
 - System must be powered from an easily accessible power source (Wall outlet, Battery)
+- System should not blind you
 
 Non-functional:
 - System SHOULD support a resolution of either 64x128 or 128x256
