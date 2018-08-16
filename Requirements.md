@@ -1,6 +1,5 @@
 Functional:
 - System must use persistence of vision to display an image
-- System must be able to control where the position of the image is shown with respect to the viewer
 - System must retain the last image that was sent to it, and constantly display it until a new one is sent
 - System must physically support itself (Sturdy)
 - System provides an interface which users may upload still images to
