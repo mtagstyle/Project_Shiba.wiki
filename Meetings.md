@@ -1,4 +1,5 @@
 **20180822 System Components Meeting**
+
 Discussion
 1) Single power source vs. multiple power sources
 * Factors: Difficulty and cost
