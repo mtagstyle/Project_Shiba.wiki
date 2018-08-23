@@ -7,6 +7,8 @@ Functional:
 - System can be manually powered on or off without shutting off power
 - System must be powered from an easily accessible power source (Wall outlet, Battery)
 - System should not blind you
+- System will be in a 3D globe
+- System must be using 8-bit, RGB colours
 
 Non-functional:
 - System SHOULD support a resolution of either 64x128
@@ -18,8 +20,3 @@ Non-functional:
 
 Discussion Items:
 - Cost effective (0-200, 200-500, 500-1000, 1000+)
-
-Research Feasibility:
-- 2D plane vs 3D plane (Chose GLOBE)
-- System must be able to display colored images (Chosen to be RGB)
-  - System MUST support an 8-bit color depth
