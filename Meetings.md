@@ -4,9 +4,10 @@ Discussion
 * Factors: Difficulty and cost
 * Single power source
 * * Powers both the motor and hardware components 
+** Pros:
 * Multiple power source
 * * One source to power the motor, one to power the hardware
-* * Pros: Easier to distribute power through system, 
+* * Pros: Easier to implement, easier to distribute power through system, modular and easier to troubleshoot
 * * Cons: Weight / balance mechanical side of things, required to manage two sources, 
 2) LEDs 
 3) Microcontroller
